@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I’m Medam Manivarun 👋
 
-<!--
-**madammanivarun1-code/madammanivarun1-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech Student · AI & Data Science · Web Developer**
 
-Here are some ideas to get you started:
+I’m a first-year B.Tech student at Sanjay Godawat University. I’m interested in building clean, responsive websites and exploring AI and data science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🎓 Studying AI & Data Science
+- 💻 Building websites and personal projects
+- 🌱 Learning through hands-on projects
+
+## Featured projects
+
+- [My portfolio](https://github.com/madammanivarun1-code/portfolio) — My personal portfolio website.
+- [Naveen Electronics](https://github.com/madammanivarun1-code/naveen-electronics) — A website project for an electronics business.
+
+## Connect with me
+
+- [Portfolio website](https://medam-manivarun-portfolio.netlify.app/)
+- [LinkedIn](https://www.linkedin.com/in/medam-manivarun-991bb8312/)
