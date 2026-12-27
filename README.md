@@ -2,7 +2,7 @@
 
 **B.Tech Student · AI & Data Science · Web Developer**
 
-I’m a first-year B.Tech student at Sanjay Godawat University. I’m interested in building clean, responsive websites and exploring AI and data science.
+I’m a first-year B.Tech student at Sanjay Ghodawat University. I’m interested in building clean, responsive websites and exploring AI and data science.
 
 ## About me
 
